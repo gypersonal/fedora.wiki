@@ -1,1 +1,1 @@
- dnf install virt-install libvirt qemu qemu-kvm virt-manager
+  dnf install virt-install libvirt qemu qemu-kvm virt-manager
